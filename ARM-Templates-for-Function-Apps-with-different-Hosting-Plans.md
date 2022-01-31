@@ -1,4 +1,4 @@
-NOTE: Please verify the recommended function app settings for your OS and SKU from this wiki page because templates on this page are accurately including the required App Settings for each OS and SKU combination. 
+NOTE: Please verify the [recommended function app settings](App-Settings-for-Function-Apps) for your OS and SKU from this wiki page because templates on this page are accurately including the required App Settings for each OS and SKU combination. 
 
 ## Consumption plan
 
