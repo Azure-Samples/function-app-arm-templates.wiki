@@ -182,8 +182,6 @@ You can specify it by using either EP1, EP2, or EP3 for the Name property value 
 
 You will need to set the `serverFarmId` property on the app so that it points to the resource ID of the plan. You should ensure that the function app has a `dependsOn` setting for the plan as well.
 
-NOTE: In ARM template, do NOT set the `WEBSITE_CONTENTSHARE` setting for Elastic Premium plan, because it is generated for you when the site is first created.
-
 ```json
 {
   "type": "Microsoft.Web/sites",
