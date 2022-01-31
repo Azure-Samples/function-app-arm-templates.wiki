@@ -221,9 +221,9 @@ WEBSITE_VNET_ROUTE_ALL = 1
 
 ### Why ARM template deletes and replace application settings for a function app?
 
-This is an expected behavior that the ARM template will delete the existing app settings and replace the app settings for a function app based on the app settings present in the ARM template. Therefore, please include rest of the existing app settings in the template to preserve them.
+This is an expected behavior that the ARM template will delete the existing app settings and replace the app settings for a function app based on the app settings present in the ARM template. The API requires the payload to contains all necessary settings which will replace the existing one entirely. There is no partial remove or patch support with existing AppSettings. For instance, if one you want to add a new setting, one needs to get existing set, add to that collection and update as a whole.
 
-This does not apply only if none of the app settings are defined in the current template.
+Therefore, please include all of the existing app settings in the template to preserve them. This does not apply only if the app settings block is not defined in the current template.
 
 <br/>
 
