@@ -47,7 +47,7 @@ Use APPLICATIONINSIGHTS_CONNECTION_STRING instead of APPINSIGHTS_INSTRUMENTATION
 
 <br/>
 
-### WEBSITE_RUN_FROM_PACKAGE = 1
+### WEBSITE_RUN_FROM_PACKAGE
 
 + The app setting WEBSITE_RUN_FROM_PACKAGE=1 is needed for [Zip Deploy with Run From Package](Best-Practices-Guide#zipdeploy-run-from-package-with-arm-template). It is the recommended path of deployment, except Linux Consumption plan. 
 + For Linux Consumption plan, do not use ZipDeploy extension. Set appSetting `WEBSITE_RUN_FROM_PACKAGE=URL` for deployment using the .zip package url. 
