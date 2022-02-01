@@ -7,7 +7,7 @@ The value of a dependency is simply the name of a resource. A full `resourceId` 
 
 Conditional resources are automatically removed from the dependency graph when not deployed. Authoring these dependencies can be done as if the resource will always be deployed.  
 
-The following example shows declartion of dependsOn element, and for the full deployment template, see [Function App with Basic Resources](../blob/master/function-app-premium-plan/azuredeploy.json) template:
+The following example shows declartion of dependsOn element, and for the full deployment template, see [Function App with Basic Resources](../blob/main/function-app-premium-plan/azuredeploy.json) template:
 
 ```json
 "dependsOn": [
@@ -95,7 +95,7 @@ NOTE: Please include rest of the existing app settings in the template to preser
 
 ### App Settings in ARM template
 
-* It is strictly recommended to include AppSettings as part of Site resource, instead of providing it separately in resources like SiteConfig resource, Sites/Config and Sites/AppSettings resources. When creating the site, add app settings to site config under properties like this `"properties": { "siteConfig": { "appSettings": [ ] } } }` and make the ZipDeploy resource depend on the site. Here is the [sample template](../blob/master/function-app-premium-plan/azuredeploy.json#L135-L198). 
+* It is strictly recommended to include AppSettings as part of Site resource, instead of providing it separately in resources like SiteConfig resource, Sites/Config and Sites/AppSettings resources. When creating the site, add app settings to site config under properties like this `"properties": { "siteConfig": { "appSettings": [ ] } } }` and make the ZipDeploy resource depend on the site. Here is the [sample template](../blob/main/function-app-premium-plan/azuredeploy.json#L135-L198). 
 
 * It is an expected behavior that the ARM template will delete the existing app settings and replace the app settings for a function app based on the app settings present in the ARM template. The API requires the payload to contains all necessary settings which will replace the existing one entirely. There is no partial remove or patch support with existing AppSettings. For instance, if one you want to add a new setting, one needs to get existing set, add to that collection and update as a whole.
 
