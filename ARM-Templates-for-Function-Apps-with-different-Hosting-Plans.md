@@ -6,7 +6,7 @@ The Consumption plan automatically allocates compute power when your code is run
 
 A Consumption plan doesn't need to be defined. One will automatically be created or selected on a per-region basis when you create the function app resource itself. 
 
-### For [Windows Consumption plan](../blob/master/function-app-windows-consumption/azuredeploy.json):
+### For [Windows Consumption plan](../blob/main/function-app-windows-consumption/azuredeploy.json):
 
 You can specify it by using the Dynamic value for the computeMode and sku properties:
 
@@ -86,7 +86,7 @@ If you do explicitly define your Consumption plan, you will need to set the `ser
 }
 ```
 
-### For [Linux Consumption plan](../blob/master/function-app-linux-consumption/azuredeploy.json):
+### For [Linux Consumption plan](../blob/main/function-app-linux-consumption/azuredeploy.json):
 
 To run your app on Linux, you must also set property `"reserved": true` for the serverfarms resource:
 
@@ -153,7 +153,7 @@ The function app must have set `"kind": "functionapp,linux"`, and it must have s
 }
 ```
 
-## [Premium plan](../blob/master/function-app-premium-plan/azuredeploy.json)
+## [Premium plan](../blob/main/function-app-premium-plan/azuredeploy.json)
 
 The Premium plan offers the same scaling as the Consumption plan but includes dedicated resources and extra capabilities. To learn more, see [Azure Functions Premium Plan](https://docs.microsoft.com/en-us/azure/azure-functions/functions-premium-plan?tabs=portal).
 
@@ -316,7 +316,7 @@ The function app must have set `"kind": "functionapp,linux"`, and it must have s
 }
 ```
 
-## [App Service plan](../blob/master/function-app-dedicated-plan/azuredeploy.json)
+## [App Service plan](../blob/main/function-app-dedicated-plan/azuredeploy.json)
 
 In the App Service plan, your function app runs on dedicated VMs on Basic, Standard, and Premium SKUs, similar to web apps. For details about how the App Service plan works, see the [Azure Functions Dedicated Plan](https://docs.microsoft.com/en-us/azure/azure-functions/dedicated-plan).
 
