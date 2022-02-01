@@ -4,17 +4,17 @@ This repo contains currently available Azure Resource Manager templates for depl
 
 Templates for the following OS and SKU are available:
 
-1. Create [Function App with Consumption Plan on Linux](../blob/master/function-app-linux-consumption)
-2. Create [Function App with Consumption Plan on Windows](../blob/master/function-app-windows-consumption)
-3. Create [Function App with Premium Plan](../blob/master/function-app-premium-plan) on Windows/Linux
-4. Create [Function App with Dedicated Plan](../blob/master/function-app-dedicated-plan) on Windows/Linux
+1. Create [Function App with Consumption Plan on Linux](../blob/main/function-app-linux-consumption)
+2. Create [Function App with Consumption Plan on Windows](../blob/main/function-app-windows-consumption)
+3. Create [Function App with Premium Plan](../blob/main/function-app-premium-plan) on Windows/Linux
+4. Create [Function App with Dedicated Plan](../blob/main/function-app-dedicated-plan) on Windows/Linux
 
 Templates for the following deployment and networking scenarios are available:
 
-1. Create [Function App with a Deployment Slot](../blob/master/function-app-deployment-slot)
-2. Create [Function App with Virtual Network Integration](../blob/master/function-app-vnet-integration)
-3. Create [Function App with Azure Storage private endpoints](../blob/master/function-app-storage-private-endpoints)
-4. Deploy [Function App with ZipDeploy using Run From Package](../blob/master/zip-deploy-run-from-package)
+1. Create [Function App with a Deployment Slot](../blob/main/function-app-deployment-slot)
+2. Create [Function App with Virtual Network Integration](../blob/main/function-app-vnet-integration)
+3. Create [Function App with Azure Storage private endpoints](../blob/main/function-app-storage-private-endpoints)
+4. Deploy [Function App with ZipDeploy using Run From Package](../blob/main/zip-deploy-run-from-package)
 
 This repo also contains wiki pages on the following:
 
