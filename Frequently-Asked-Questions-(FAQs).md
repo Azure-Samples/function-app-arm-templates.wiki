@@ -6,7 +6,7 @@
 
 Please make sure you declare that the ZipDeploy resource depends on the site. Dependencies are required for resources that are deployed within the same template, especially when the order of creation matters. For Example: If function app site and ZipDeploy extension are being deployed in the same template, then it is important to declare that the ZipDeploy resource depends on the site. Because only after the creation of the site, we want to create ZipDeploy extension for deployment.
 
-**Solution:** The following example shows declartion of dependsOn element, and for the full deployment template, see [Function App with Basic Resources](../blob/master/function-app-premium-plan/azuredeploy.json#L186-L198) template:
+**Solution:** The following example shows declartion of dependsOn element, and for the full deployment template, see [Function App with Basic Resources](../blob/main/function-app-premium-plan/azuredeploy.json#L186-L198) template:
 
 ```json
 "dependsOn": [
@@ -53,7 +53,7 @@ Please make sure that the app settings are NOT being independently updated in th
 ```  
 
 **Solution:** Try to deploy with one of the two ways mentioned below.
-<br/> i) It is strictly recommended to include AppSettings as part of Site resource, instead of providing it separately in resources like SiteConfig resource, Sites/Config and Sites/AppSettings resources. When creating the site, add app settings to site config under properties like this `"properties": { "siteConfig": { "appSettings": [ ] } } }` and make the ZipDeploy resource depend on the site. Here is the [sample template](../blob/master/function-app-premium-plan/azuredeploy.json#L135-L198). 
+<br/> i) It is strictly recommended to include AppSettings as part of Site resource, instead of providing it separately in resources like SiteConfig resource, Sites/Config and Sites/AppSettings resources. When creating the site, add app settings to site config under properties like this `"properties": { "siteConfig": { "appSettings": [ ] } } }` and make the ZipDeploy resource depend on the site. Here is the [sample template](../blob/main/function-app-premium-plan/azuredeploy.json#L135-L198). 
 <br/> ii) You can split it into two separate ARM templates. First, run the template to update the app settings, and then second template for deployment. 
 
 3. **Invalid or Expired SAS URL**
