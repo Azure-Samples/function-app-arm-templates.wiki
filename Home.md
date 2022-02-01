@@ -2,6 +2,13 @@
 
 This repo contains currently available Azure Resource Manager templates for deploying Function App with recommended settings and best practices. 
 
+This repo also contains wiki pages on the following:
+
+1. [Best Practices Guide](Best-Practices-Guide)
+2. [Frequently Asked Questions (FAQs)](Frequently-Asked-Questions-(FAQs))
+3. [Important App Settings for Function Apps](App-Settings-for-Function-Apps)
+4. [ARM Templates for Function App with different Hosting Plans](ARM-Templates-for-Function-Apps-with-different-Hosting-Plans)
+
 Templates for the following OS and SKU are available:
 
 1. Create [Function App with Consumption Plan on Linux](../blob/main/function-app-linux-consumption)
@@ -15,13 +22,6 @@ Templates for the following deployment and networking scenarios are available:
 2. Create [Function App with Virtual Network Integration](../blob/main/function-app-vnet-integration)
 3. Create [Function App with Azure Storage private endpoints](../blob/main/function-app-storage-private-endpoints)
 4. Deploy [Function App with ZipDeploy using Run From Package](../blob/main/zip-deploy-run-from-package)
-
-This repo also contains wiki pages on the following:
-
-1. [Best Practices Guide](Best-Practices-Guide)
-2. [Frequently Asked Questions (FAQs)](Frequently-Asked-Questions-(FAQs))
-3. [Important App Settings for Function Apps](App-Settings-for-Function-Apps)
-4. [ARM Templates for Function App with different Hosting Plans](ARM-Templates-for-Function-Apps-with-different-Hosting-Plans)
 
 For more information on deploying ARM template, please refer: [Deploy resources with ARM templates](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-portal)
 
