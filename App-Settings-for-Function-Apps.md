@@ -1,6 +1,6 @@
 ### Strongly Recommended 
 
-It is strongly recommended that this setting to be set at app creation time and immutable thru out the lifetime of an app. In fact, there is no scenario that one would need to change this setting occasionally or especially during deployment. Modifying this will cause the deployment and app runtime to behavior incorrectly, guaranteed downtime and data loss perception (deployed files are not where they are expected because imagine swapping a hard drive while installing a software to a computer).
+It is strongly recommended that this setting **to be set at app creation time and immutable thru out the lifetime of an app.** In fact, there is no scenario that one would need to change this setting occasionally or especially during deployment. Modifying this will cause the deployment and app runtime to behavior incorrectly, guaranteed downtime and data loss perception (deployed files are not where they are expected because imagine swapping a hard drive while installing a software to a computer).
 
 <br/>
 
