@@ -168,9 +168,9 @@ App setting required for Premium plan or Consumption plan on Windows and Premium
 + WEBSITE_CONTENTAZUREFILECONNECTIONSTRING 
 + WEBSITE_CONTENTSHARE
 
-NOTE: In ARM template, do NOT set the WEBSITE_CONTENTSHARE setting in a deployment slot, because it is generated for you when the app is created in the deployment slot.
+NOTE: In ARM template, for Windows, do not need to set the WEBSITE_CONTENTSHARE setting in a deployment slot, because it is generated for you when the app is created in the deployment slot.
 
-NOTE: In ARM template, do NOT set the WEBSITE_CONTENTSHARE setting for Elastic Premium plan, because it is generated for you when the site is first created.
+NOTE: In ARM template, for Windows, do not need to set the WEBSITE_CONTENTSHARE setting for Elastic Premium plan, because it is generated for you when the site is first created.
 
 <br/>
 
