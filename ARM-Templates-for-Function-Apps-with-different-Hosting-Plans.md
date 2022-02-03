@@ -342,6 +342,8 @@ You can specify it by using the following SKU properties:
 
 You will need to set the `serverFarmId` property on the app so that it points to the resource ID of the plan. You should ensure that the function app has a `dependsOn` setting for the plan as well.
 
+On App Service plan, you should enable the `"alwaysOn": true` setting under site config so that your function app runs correctly. On an App Service plan, the functions runtime goes idle after a few minutes of inactivity, so only HTTP triggers will "wake up" your functions.
+
 ```json
 {
   "type": "Microsoft.Web/sites",
@@ -357,6 +359,7 @@ You will need to set the `serverFarmId` property on the app so that it points to
   "properties": {
     "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', variables('hostingPlanName'))]",
     "siteConfig": {
+      "alwaysOn": true,
       "appSettings": [
         {
           "name": "APPINSIGHTS_INSTRUMENTATIONKEY",
@@ -412,6 +415,8 @@ To run your app on Linux, you must also set property `"reserved": true` for the 
 ```
 You will need to set the `serverFarmId` property on the app so that it points to the resource ID of the plan. You should ensure that the function app has a `dependsOn` setting for the plan as well. 
 
+On App Service plan, you should enable the `"alwaysOn": true` setting under site config so that your function app runs correctly. On an App Service plan, the functions runtime goes idle after a few minutes of inactivity, so only HTTP triggers will "wake up" your functions.
+
 The function app must have set `"kind": "functionapp,linux"`, and it must have set property `"reserved": true`. Linux apps should also include a `linuxFxVersion` property under siteConfig. If you are just deploying code, the value for this is determined by your desired runtime stack in the format of runtime|runtimeVersion. For example: `python|3.7`, `node|14` and `dotnet|3.1`.
 
 ```json
@@ -430,6 +435,7 @@ The function app must have set `"kind": "functionapp,linux"`, and it must have s
     "reserved": true,
     "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', variables('hostingPlanName'))]",
     "siteConfig": {
+      "alwaysOn": true,
       "linuxFxVersion": "node|14",
       "appSettings": [
         {
