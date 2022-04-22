@@ -5,7 +5,7 @@ There are two resources that are recommended that could help.
 
 [Terraform GitHub Issues related to Azure Functions](https://github.com/hashicorp/terraform-provider-azurerm/labels/service%2ffunctions)
 
-In addition the Terraform AzureRM 3.0 releases has improved the Azure Functions support.
+In addition the Terraform AzureRM 3.0 release has improved the Azure Functions support.
 
 [Terraform AzureRM 3.0 Brings Enhanced Azure Function Support](https://www.hashicorp.com/blog/terraform-azurerm-3-0-brings-enhanced-azure-function-support)
 
