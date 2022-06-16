@@ -21,7 +21,10 @@ Templates for the following deployment and networking scenarios are available:
 1. Create [Function App with a Deployment Slot](../blob/main/function-app-deployment-slot)
 2. Create [Function App with Virtual Network Integration](../blob/main/function-app-vnet-integration)
 3. Create [Function App with Azure Storage private endpoints](../blob/main/function-app-storage-private-endpoints)
-4. Deploy [Function App with ZipDeploy using Run From Package](../blob/main/zip-deploy-run-from-package)
+4. Create [Function App with private endpoints and Azure Storage with private endpoints](../blob/main/function-app-private-endpoints-storage-private-endpoints)
+    - Deploy [Function App with ARM template using Az CLI](../blob/main/zip-deploy-arm-az-cli)
+    - Deploy [Function App with ARM template in GitHub Workflow](../blob/main/zip-deploy-arm-github-workflow)
+5. Deploy [Function App with ZipDeploy using Run From Package](../blob/main/zip-deploy-run-from-package)
 
 For more information on deploying ARM template, please refer: [Deploy resources with ARM templates](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-portal)
 
