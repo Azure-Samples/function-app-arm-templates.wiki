@@ -13,8 +13,8 @@ It is strongly recommended that this setting **to be set at app creation time an
 |AzureWebJobsStorage|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|
 |FUNCTIONS_EXTENSION_VERSION|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|
 |FUNCTIONS_WORKER_RUNTIME|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|✅Yes|
-|WEBSITE_CONTENTAZUREFILECONNECTIONSTRING|✅Yes|✅Yes|❌No|❌No|✅Yes|❌No|
-|WEBSITE_CONTENTSHARE|✅Yes|✅Yes|❌No|❌No|✅Yes|❌No|
+|WEBSITE_CONTENTAZUREFILECONNECTIONSTRING|✅Yes|✅Yes|❌No|✅Yes|✅Yes|❌No|
+|WEBSITE_CONTENTSHARE|✅Yes|✅Yes|❌No|✅Yes|✅Yes|❌No|
 |WEBSITE_RUN_FROM_PACKAGE = 1|✅Yes|✅Yes|✅Yes|❌No|✅Yes|✅Yes|
 |WEBSITE_NODE_DEFAULT_VERSION = ~14|✅Yes - for node.js only|✅Yes - for node.js only|✅Yes - for node.js only|❌No|❌No|❌No|
 
