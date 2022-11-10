@@ -143,7 +143,6 @@ To enable the remote build processes on Linux, please verify the following app s
 
 + `WEBSITE_RUN_FROM_PACKAGE=0` or WEBSITE_RUN_FROM_PACKAGE app setting removed
 + `SCM_DO_BUILD_DURING_DEPLOYMENT=true`
-+ `ENABLE_ORYX_BUILD=true`
 
 <br/>
 
