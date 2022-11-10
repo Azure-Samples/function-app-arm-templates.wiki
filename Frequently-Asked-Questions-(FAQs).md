@@ -144,6 +144,8 @@ To enable the remote build processes on Linux, please verify the following app s
 + `WEBSITE_RUN_FROM_PACKAGE=0` or WEBSITE_RUN_FROM_PACKAGE app setting removed
 + `SCM_DO_BUILD_DURING_DEPLOYMENT=true`
 
+For Functions app on Linux, `ENABLE_ORYX_BUILD=true` is set by default. If this build does not work for you e.g. for dotnet or java app, then set `ENABLE_ORYX_BUILD=false`. 
+
 <br/>
 
 ### Why DevOps task and ARM template deployment was successful but latest code not reflected on site?
