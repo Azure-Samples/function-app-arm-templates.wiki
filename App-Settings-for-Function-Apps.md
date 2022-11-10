@@ -81,7 +81,8 @@ To enable the same build processes that you get with continuous integration, add
 
 + `WEBSITE_RUN_FROM_PACKAGE=0` or Remove WEBSITE_RUN_FROM_PACKAGE app setting
 + `SCM_DO_BUILD_DURING_DEPLOYMENT=true`
-+ `ENABLE_ORYX_BUILD=true`
+
+For Functions app on Linux, `ENABLE_ORYX_BUILD=true` is set by default. If this build does not work for you e.g. for dotnet or java app, then set `ENABLE_ORYX_BUILD=false`. 
 
 When apps are built remotely on Linux, they run from package.
 
