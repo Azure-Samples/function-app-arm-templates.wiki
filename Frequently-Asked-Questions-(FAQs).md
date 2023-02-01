@@ -186,7 +186,7 @@ OR Why the Function app is unavailable (throwing 500 error) during slot swap for
 ### How to swap deployment slot with production slot using ARM template?
 
 For swapping the 2 slots, it is recommended to have 2 separate templates:
-1. First run this template successfully for [deploying to slot using ZipDeploy](../blob/main/function-app-arm-templates/tree/main/function-app-deployment-slot). Test deployment slot thoroughly if any testing steps involved. 
+1. First run this template successfully for [deploying to slot using ZipDeploy](../blob/main/function-app-deployment-slot). Test deployment slot thoroughly if any testing steps involved. 
 2. Then run this [template for swapping slots](https://azure.github.io/AppService/2019/10/02/Swap-slots-with-arm-templates.html).
 
 <br/>
