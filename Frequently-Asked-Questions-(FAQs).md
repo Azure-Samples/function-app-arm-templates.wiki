@@ -326,3 +326,36 @@ For further troubleshooting, you can setup a test resource group to look out for
 On [Visual Studio Code](https://code.visualstudio.com/), install the latest [Azure Resource Manager Tools extension](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools).
 
 This extension catches syntactically errors in your ARM Template pre-deployment. [Here](https://docs.microsoft.com/en-us/azure/azure-resource-manager/troubleshooting/quickstart-troubleshoot-arm-deployment?tabs=azure-cli#fix-validation-error) are couple of visual examples of errors.
+
+<br/>
+
+### How can I add wait time or delay between resources in my ARM template?
+
+You can add wait time or delay between resources using deployment `deploymentScripts` in your ARM template like below. Here the `dependsOn` should include the resource after which you want to add a wait time.
+
+```
+    {
+      "type": "Microsoft.Resources/deploymentScripts",
+      "apiVersion": "2020-10-01",
+      "kind": "AzurePowerShell",
+      "name": "WaitSection",
+      "location": "[parameters('location')]",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]"
+      ],
+      "properties": {
+        "azPowerShellVersion": "7.0",
+        "scriptContent": "start-sleep -Seconds 60",
+        "cleanupPreference": "Always",
+        "retentionInterval": "PT1H"
+      }
+    }
+```
+
+Whichever resource we want to create after wait time should have a `dependsOn` block like below.
+
+```
+      "dependsOn": [
+        "WaitSection"
+      ]
+```
