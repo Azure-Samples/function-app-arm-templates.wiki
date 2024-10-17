@@ -15,6 +15,7 @@ Templates for the following OS and SKU are available:
 2. Create [Function App with Consumption Plan on Windows](../blob/main/function-app-windows-consumption)
 3. Create [Function App with Premium Plan](../blob/main/function-app-premium-plan) on Windows/Linux
 4. Create [Function App with Dedicated Plan](../blob/main/function-app-dedicated-plan) on Windows/Linux
+5. Create [Function App with Flex Consumption Plan on Linux](../blob/main/function-app-linux-flex-consumption)
 
 Templates for the following deployment and networking scenarios are available:
 
